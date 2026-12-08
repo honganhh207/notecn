@@ -1,2 +1,0 @@
-# notecn
-qk
